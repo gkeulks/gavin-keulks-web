@@ -278,7 +278,15 @@ walk the text nodes taking a `Range` rect per character and group by rounded
   here, via the Page Links To box in its editor; its `people.wou.edu` pages
   await WOU IT.
 - `public/_headers` — HSTS, CSP, nosniff, X-Frame-Options, Referrer-Policy,
-  Permissions-Policy, COOP, immutable `/_astro/*`.
+  Permissions-Policy, COOP, immutable `/_astro/*`. **The CSP allows exactly one
+  third party: Cloudflare Web Analytics** (`script-src` +
+  `static.cloudflareinsights.com`, `connect-src` + `cloudflareinsights.com`,
+  22 Nov 2026). Cloudflare injects that beacon at the edge **only for
+  browser-like requests**, so a plain `curl` never shows it — fetch with a
+  browser User-Agent and `Accept: text/html` before claiming the site loads no
+  third-party script. Before the CSP change the beacon was silently blocked.
+  The frame-ancestors/X-Frame-Options deny means online validators must fetch
+  the live URL themselves; you cannot iframe the live site.
 - `public/_redirects` — `/spatial-trauma/` → `/fieldwork/`, `/contact/` → `/`.
 - `wrangler.jsonc` — Workers Static Assets. `not_found_handling: "404-page"` is
   what makes the custom 404 reachable; Workers' default never serves it.
