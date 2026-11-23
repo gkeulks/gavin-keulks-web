@@ -262,8 +262,12 @@ walk the text nodes taking a `Range` rect per character and group by rounded
   author, no ISBNs — each page is read alone, so no cross-page `@id`).
   **Every fact in it came from the site; change it there first.** Titles are
   descriptive, set 30 Sept 2026 (&ldquo;Books on Kingsley and Martin Amis ·
-  Gavin Keulks&rdquo;): `Layout` appends the suffix, and Home and About use
-  `bareTitle` to carry their own. Keep titles under ~60 characters and
+  Gavin Keulks&rdquo;): `Layout` appends the suffix, and Home alone uses
+  `bareTitle` to carry its own ("Gavin Keulks — Writing and Web Design", 22 Nov
+  2026; About is now plain "About · Gavin Keulks"). **Gavin does not call
+  himself a "writer" in titles or descriptions for now** — he may in a year, and
+  that is the goal; the lede's first sentence is what Google shows as the snippet.
+  The Layout fallback description is used by no current page. Keep titles under ~60 characters and
   descriptions under ~155; both are props, so they take the character, never an
   entity. The card image is
   `public/og/gavin-keulks.jpg`, 1200×630, cropped like the Home hero so the
