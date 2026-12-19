@@ -77,7 +77,7 @@ material and adding the sections below.
   Its 13rem width is sized to the prose block, so **re-measure it whenever the
   *Flight* copy changes**.
 - **Consulting** — external program review, assessment, and curricular reform.
-  Since Dec 2026 a **Leadership and Administration** section (prose, then the
+  Since Dec 2026 a **Leadership and Governance** section (not "Administration": Gavin was never an administrator) (prose, then the
   Honors / Trustee / Senate rows, matching About's) follows the lede, so the
   credentials a hiring reader needs are on this page. An Inquiries line with an
   email was proposed and declined (no addresses in markup; it would end on
