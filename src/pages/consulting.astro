@@ -21,6 +21,30 @@ import Layout from '../layouts/Layout.astro';
 				honors. I welcome invitations for site visits, although I have worked
 				equally effectively in virtual arrangements.
 			</p>
+			<p class="eyebrow">Services</p>
+			<ul class="record-list services">
+				<li class="record-row">
+					<span class="record-item">
+						External program review: evaluation of the self-study, site visit, and
+						a written report with prioritized recommendations
+					</span>
+				</li>
+				<li class="record-row">
+					<span class="record-item">Self-study preparation and assessment planning</span>
+				</li>
+				<li class="record-row">
+					<span class="record-item">
+						Curriculum redesign, including consolidation of majors and
+						rearticulation pathways for continuing students
+					</span>
+				</li>
+				<li class="record-row">
+					<span class="record-item">
+						Honors program development, advising structures, and program
+						redesigns and transitions
+					</span>
+				</li>
+			</ul>
 			<p>
 				I completed formal training as a program reviewer through the National
 				Collegiate Honors Council&rsquo;s &ldquo;Institute for Strategic Planning,
@@ -287,6 +311,18 @@ import Layout from '../layouts/Layout.astro';
 
 	.area p:last-of-type {
 		margin-bottom: 0;
+	}
+
+	.lede .eyebrow {
+		margin: 2rem 0 0.5rem;
+	}
+
+	.lede .services {
+		margin-bottom: 2rem;
+	}
+
+	.services .record-row {
+		grid-template-columns: 1fr;
 	}
 
 	.area p + .record-list {
