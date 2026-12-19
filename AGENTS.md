@@ -77,11 +77,13 @@ material and adding the sections below.
   Its 13rem width is sized to the prose block, so **re-measure it whenever the
   *Flight* copy changes**.
 - **Consulting** — external program review, assessment, and curricular reform.
-  Since Dec 2026 a **Leadership and Governance** section (not "Administration": Gavin was never an administrator) (prose, then the
+  Since Dec 2026: a **Services** list (eyebrow + single-column record rows)
+  between the opening and iSPARK, and a **Leadership and Governance** section (not "Administration": Gavin was never an administrator) (prose, then the
   Honors / Trustee / Senate rows, matching About's) follows the lede, so the
   credentials a hiring reader needs are on this page. An Inquiries line with an
   email was proposed and declined (no addresses in markup; it would end on
-  signposting).
+  signposting). About's first bio paragraph links to it ("external program
+  reviewer") &mdash; its only inbound link besides the nav.
   Deliberately carries **no `.cv-line`**: it pointed at both About and the vita,
   so the page ended on signposting rather than a thought.
 - **Teaching** — course list. Header reads *Teaching Portfolio*; nav says
