@@ -271,7 +271,7 @@ walk the text nodes taking a `Range` rect per character and group by rounded
   descriptive, set 30 Sept 2026 (&ldquo;Books on Kingsley and Martin Amis ·
   Gavin Keulks&rdquo;): `Layout` appends the suffix, and Home alone uses
   `bareTitle` to carry its own ("Gavin Keulks — Writing and Web Design", 22 Nov
-  2026; About is now plain "About · Gavin Keulks"). **Gavin does not call
+  2026; About is "Biography and Academic Leadership · Gavin Keulks" since 28 Dec 2026). **Gavin does not call
   himself a "writer" in titles or descriptions for now** — he may in a year, and
   that is the goal; the lede's first sentence is what Google shows as the snippet.
   The Layout fallback description is used by no current page. Keep titles under ~60 characters and
