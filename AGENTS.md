@@ -64,7 +64,7 @@ material and adding the sections below.
   Click any photograph for a lightbox at 94vw — that is what lets the grid stay
   at 373px. The page's rule: **continuous prose keeps the 42rem measure; short
   records and pictures take the wide band.**
-- **Creative Work** — the novel *Flight* (under agent review, with a full
+- **Creative Work** — the novel *Flight* (with a full
   description drawn from Gavin's own query letter) published poems, both
   Merton poems linked to the Thomas Merton Society's PDFs, and (added 30 Sept) a
   one-entry **Creative Nonfiction** section for his Huxley-volume essay. Byline

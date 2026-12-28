@@ -45,7 +45,7 @@ export const sections: NavSection[] = [
 	{
 		slug: 'creative-work',
 		title: 'Creative Work',
-		blurb: '<em>Flight</em>, a novel manuscript under agent review, and published poems.',
+		blurb: '<em>Flight</em>, a novel manuscript, and published poems.',
 		live: true,
 	},
 	{
