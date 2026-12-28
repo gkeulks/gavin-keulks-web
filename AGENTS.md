@@ -282,8 +282,10 @@ walk the text nodes taking a `Range` rect per character and group by rounded
   Google Search Console (DNS record on Cloudflare — do not remove it) and the
   sitemap is submitted. The old WordPress site
   (`wp.wou.education/keulksg/`) 301s each of its four pages to the matching page
-  here, via the Page Links To box in its editor; its `people.wou.edu` pages
-  await WOU IT.
+  here, via the Page Links To box in its editor; the `people.wou.edu` and
+  `wou.edu/~keulksg/` pages 301 here too, done by WOU IT in Nov 2026.
+  **Cloudflare Crawler Hints is on** (28 Dec 2026; Caching → Configuration), so
+  Bing and other IndexNow engines are told when pages change.
 - `public/_headers` — HSTS, CSP, nosniff, X-Frame-Options, Referrer-Policy,
   Permissions-Policy, COOP, immutable `/_astro/*`. **The CSP allows exactly one
   third party: Cloudflare Web Analytics** (`script-src` +
