@@ -148,14 +148,18 @@ const books = [
 					<span class="now-index">03</span>
 					<div class="now-body">
 						<h2>The Martin Amis Web</h2>
-						<p class="now-meta">Web administration &middot; Since&nbsp;2006</p>
+						<p class="now-meta">Web administration and content curation&nbsp;&middot; Since&nbsp;2006</p>
 						<p>
 							The authoritative digital archive for one of England&rsquo;s most
 							important contemporary writers. Designated a site of scholarly
 							significance by the British&nbsp;Library and archived every six
 							months as part of their UK Web Archive&nbsp;Project.
 						</p>
-						<a class="more" href="/digital-work/">Digital Work</a>
+						<p class="more-links">
+							<a class="more" href="/digital-work/">Digital Work</a>
+							<span class="more-sep" aria-hidden="true">&middot;</span>
+							<a class="more" href="https://martinamisweb.com/" target="_blank" rel="noopener noreferrer">The Martin&nbsp;Amis Web</a>
+						</p>
 					</div>
 				</li>
 			</ol>
@@ -307,6 +311,11 @@ const books = [
 		font-size: 0.76rem;
 		font-weight: 500;
 		letter-spacing: 0.02em;
+	}
+
+	.more-sep {
+		margin-inline: 0.2rem;
+		color: var(--color-ink-faint);
 	}
 
 	.shelf-link {
