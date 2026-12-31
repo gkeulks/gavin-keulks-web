@@ -19,7 +19,8 @@ material and adding the sections below.
 - **Home** — name, lede, portrait; a tinted band of the three book covers; a
   numbered "Currently Working On" list (*Flight* / Irish Traumatic Spaces / The
   Martin Amis Web, whose link now goes to Digital Work like the other two go to
-  their pages — Gavin ruled the three stay, for the parallel with the three
+  their pages, followed since 30 Dec 2026 by a second link, after a dot, to the
+  live site — Gavin ruled the three stay, for the parallel with the three
   books). Redesigned Sept 2026; the old section index is gone, since
   the top nav already lists the sections. The portrait is **no longer the WOU
   studio headshot** — it is a 2013 frame of Gavin reading aloud from a
@@ -199,6 +200,9 @@ check `dist/` before "fixing" it.
 - **HTML entities only** in `.astro` prose: `&rsquo; &ldquo; &rdquo; &mdash;
   &ndash;` — never raw Unicode curly punctuation. Use `&nbsp;` to hold phrases
   together across line breaks.
+- **Martin Amis Web wording (30 Dec 2026):** Gavin has "curated and edited" it,
+  not "overseen and administered"; and it is the "UK Web Archive project",
+  lowercase p, everywhere.
 - **External links open in a new tab:** `target="_blank"` plus
   `rel="noopener noreferrer"`. Internal links and `mailto:` stay in-tab.
 - ***Flight* is roman in headings, italic inside sentences** (his rule). So
